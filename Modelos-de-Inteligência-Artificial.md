@@ -67,5 +67,6 @@ Recebe a sequencia em formato FASTA (A, C, G, T) processa a mesma  e retorna um 
 - Link para ncbi com pesquisa BRCA1 (https://www.ncbi.nlm.nih.gov/nuccore/?term=%22brca1%22+and+complete+sequence+and+homo+sapiens)
 - https://blast.ncbi.nlm.nih.gov/Blast.cgi?CMD=Get&RID=2CR6ARCC016
 - Gene completo (https://www.ncbi.nlm.nih.gov/nuccore/L78833.1)
+- Ensenbly api (https://rest.ensembl.org/)
 
 </div>
