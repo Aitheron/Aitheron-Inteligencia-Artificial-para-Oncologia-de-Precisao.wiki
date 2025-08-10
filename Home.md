@@ -21,7 +21,7 @@
 >
 > [Requisitos do Projeto](https://github.com/Marlon-Souza16/Redes-Neurais-e-Proteomica/wiki/Requisitos-do-Projeto)
 >
-> [Modelos de IA](https://github.com/Marlon-Souza16/Redes-Neurais-e-Proteomica/wiki/Modelos-de-Intelig%C3%AAncia-Artificial)
+> [Modelos de IA](https://github.com/Aitheron/Aitheron-Intelig-ncia-Artificial-para-Oncologia-de-Precis-o/wiki/Modelos-de-Intelig%C3%AAncia-Artificial)
 >
 > [Estudos Cientificos](https://github.com/Marlon-Souza16/Redes-Neurais-e-Proteomica/wiki/Estudos-Cient%C3%ADficos)
 >
