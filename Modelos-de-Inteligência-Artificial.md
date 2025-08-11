@@ -47,8 +47,8 @@ A partir disso o fluxo seria:
 
 O que resultaria em uma saída do modelo similar a essa:
 
-Classe prevista: Potencialmente Patogênica
-risco patogenico dessa mutação: 0.78 (probabilidade) -> Calculado a partir 
+- Classe prevista: Potencialmente Patogênica
+- Risco patogenico dessa mutação: 0.78 (probabilidade) -> Calculado a partir 
 
 
 ### Explicação de modelos como o DNABERT:
