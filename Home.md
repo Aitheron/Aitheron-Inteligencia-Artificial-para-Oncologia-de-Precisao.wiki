@@ -1,4 +1,4 @@
-# Redes Neurais e Proteômica: Aplicando IA na Descoberta de Tratamentos para o Câncer de Mama
+# Aitheron: Inteligência Artificial para Oncologia de Precisão
 
 <br>
 
